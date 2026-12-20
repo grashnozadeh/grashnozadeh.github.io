@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fatemeh Rashnozadeh</title>
+<meta name="claude:search" content="Personal academic website of Fatemeh Rashnozadeh, a robotics researcher. It opens with an animated walking robot crossing stairs and a ramp, with a slider from simulation to the real world, then robot videos, research, publications, experience, a photo and contact. Turquoise, deep blue and pomegranate red. Also: homepage, portfolio, online CV.">
+<meta name="description" content="Robotics researcher working on reinforcement learning and sim-to-real transfer for legged robots. M.Sc. student at Iran University of Science and Technology.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Fatemeh Rashnozadeh">
+<meta property="og:description" content="Reinforcement learning and sim-to-real transfer for legged robots.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Sections">
+    <a href="#videos">Videos</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="intro">
+    <h1>Fatemeh (Ghazal) Rashnozadeh</h1>
+    <p class="lead">Robots learn to walk quickly in simulation. I work on making them walk just as well in the real world.</p>
+    <p>M.Sc. student in Mechanical Engineering, Iran University of Science and Technology. I study reinforcement learning, sim-to-real transfer and legged robots.</p>
+  </div>
+  <div class="stage">
+    <canvas id="walker" role="img" aria-label="Animation: a four-legged robot crosses stairs and a ramp. An outline shows the simulated robot, a solid figure shows the real one drifting away from it."></canvas>
+  </div>
+  <div class="panel">
+    <div class="knob">
+      <label for="gap">Drag to open the reality gap</label>
+      <input id="gap" type="range" min="0" max="100" value="45">
+      <div class="ends"><span>Simulation</span><span>Real world</span></div>
+    </div>
+    <p class="read"><strong id="err">0.0 cm</strong> between the simulated robot (outline) and the real one (solid). A toy model for fun, not research data.</p>
+    <button id="pause" type="button">Pause</button>
+  </div>
+</header>
+
+<main>
+<section id="videos" class="deep">
+  <div class="wrap">
+    <h2>On the real robot</h2>
+    <div id="video-list"></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="big">My thesis asks how to measure the gap between simulation and reality in deep reinforcement learning, and which methods close it best.</p>
+    <div class="topics">
+      <article>
+        <h3>Learning to walk</h3>
+        <p>I train locomotion policies in simulation with reinforcement learning and run them on a Unitree Go2. The robot has climbed and descended 10&nbsp;cm stairs and a 25° ramp.</p>
+      </article>
+      <article>
+        <h3>Seeing the ground</h3>
+        <p>I build height and traversability maps from LiDAR, and reproduce the robot's own mapping inside the simulator so that training and reality look alike to the policy.</p>
+      </article>
+      <article>
+        <h3>Correcting the motors</h3>
+        <p>Simulated motors are never quite right. With my co-authors I developed MotorNet, a small network that cut position error by 11.5% and velocity error by 25.5% on unseen recorded motion. <a href="#p1">Read the paper</a></p>
+      </article>
+    </div>
+    <p class="note">Thesis: <cite>Quantifying the Reality Gap and Comparing Methods for Reducing It in Sim-to-Real Transfer of Deep Reinforcement Learning</cite>. AI and Dynamic System Lab, supervised by <a href="https://scholar.google.com/citations?user=bluC-SMAAAAJ&amp;hl=en">Dr. Mohammad Shahbazi</a>.</p>
+  </div>
+</section>
+
+<section id="publications" class="tint">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li id="p1">
+        <h3><a href="https://doi.org/10.1109/REM71834.2026.11825514">Residual Actuator Correction via Reinforcement Learning for Sim-to-Real Transfer in Quadruped Locomotion</a></h3>
+        <p>A. Daliri, <b>F. Rashnozadeh</b>, T. Faghanidaroopi, E. Najafi, M. Shahbazi</p>
+        <p class="venue">REM 2026, IEEE</p>
+      </li>
+      <li>
+        <h3><a href="https://doi.org/10.1109/QICAR61538.2024.10496644">Simulation to Reality Semantic Segmentation for Humanoid Soccer Robots</a></h3>
+        <p>A. Gholami, <b>F. Rashnozadeh</b>, A. Rahmani, A. Nazari, P. Behvarmanesh, A. Ramirez-Serrano</p>
+        <p class="venue">QICAR 2024, IEEE</p>
+      </li>
+    </ol>
+    <h3 class="sub">RoboCup team papers</h3>
+    <ul class="team">
+      <li><a href="https://ssl.robocup.org/wp-content/uploads/2025/04/2025_TDP_SRBL.pdf">SRBL Team Description Paper</a>, Small Size League, 2025</li>
+      <li><a href="https://www.researchgate.net/publication/371673064_MRL_Team_Extended_Abstract_for_Humanoid_Kid_Size_League_of_RoboCup_2023">MRL Team Extended Abstract</a>, Humanoid Kid Size League, 2023</li>
+      <li><a href="https://ssl.robocup.org/wp-content/uploads/2019/03/2019_ETDP_MRL.pdf">MRL Extended Team Description</a>, Small Size League, 2019</li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>From building robots to teaching them</h2>
+    <ol class="path">
+      <li><span class="when">2025 to now</span><div><h3>Graduate Researcher</h3><p class="where">AI and Dynamic System Lab, Iran University of Science and Technology</p><p>Reinforcement learning and sim-to-real transfer on a Unitree Go2.</p></div></li>
+      <li><span class="when">2024 to 2025</span><div><h3>Head of Mechanical Division</h3><p class="where">SRBL Small Size League Team, Islamic Azad University, Tehran</p><p>Led the design and construction of a new team's soccer robot. The team <a href="https://ssl.robocup.org/robocups/robocup-2025/robocup-2025-teams/">qualified for RoboCup 2025</a> in its first year, but could not attend because of funding.</p></div></li>
+      <li><span class="when">2019 to 2023</span><div><h3>Head of Control Division, from 2021</h3><p class="where"><a href="https://sites.google.com/view/mrl-hsl">MRL Humanoid Robot Soccer Team</a>, Islamic Azad University, Qazvin Branch</p><p>Sim-to-real vision, humanoid walking with reinforcement learning, and arm kinematics.</p></div></li>
+      <li><span class="when">2017 to 2019</span><div><h3>Undergraduate Team Member</h3><p class="where">MRL Small Size League Team, Islamic Azad University, Qazvin Branch</p><p>Near-zero-backlash gears, a dribbler guide, and a roller speed controller.</p></div></li>
+    </ol>
+
+    <div class="cols">
+      <div>
+        <h3>Awards</h3>
+        <ul>
+          <li><b>2nd place</b>, <a href="https://humanoid.robocup.org/rc2021/">RoboCup 2021</a>, Humanoid KidSize</li>
+          <li><b>3rd place</b>, <a href="https://ssl.robocup.org/robocups/robocup-2019/robocup-2019-results/">RoboCup 2019</a>, Small Size, Division A</li>
+          <li><b>2nd place</b>, RoboCup Asia-Pacific 2018, Small Size</li>
+          <li><b>1st place</b>, RoboCup IranOpen 2018, Small Size</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><b>M.Sc., Mechanical Engineering</b>, Iran University of Science and Technology, 2025 to 2027 (expected)</li>
+          <li><b>B.Sc., Mechanical Engineering</b>, Islamic Azad University, Qazvin Branch, 2017 to 2023</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Teaching and service</h3>
+        <ul>
+          <li>Session chair and organizing team member, <a href="https://ieeexplore.ieee.org/xpl/conhome/10903511/proceeding">ICRoM 2024</a></li>
+          <li>Instructor, Introduction to Robot Kinematics, 2021</li>
+          <li>Instructor, Fundamentals of Mechanics and Heat, 2019</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note"><b>Tools I use:</b> PyTorch, Isaac Lab, Isaac Gym, MuJoCo, PyBullet, Webots, Python, C++, MATLAB and Simulink, OpenCV, SolidWorks.</p>
+  </div>
+</section>
+
+<section id="photo" class="tint">
+  <div class="wrap">
+    <h2>Profile picture</h2>
+    <img class="portrait" src="assets/portrait.jpg" width="608" height="760" alt="Portrait of Fatemeh Rashnozadeh">
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Talk to me about legged robots</h2>
+    <p class="mail"><a href="mailto:frashnozadeh@iust.ac.ir">frashnozadeh@iust.ac.ir</a></p>
+    <p><a href="https://www.linkedin.com/in/fatemeh-rashnozadeh-338b81204">LinkedIn</a></p>
+    <p class="off">Outside the lab I read poetry and ride horses.</p>
+  </div>
+</footer>
+
+<script src="videos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
