@@ -1,6 +1,6 @@
 /* Colours: turquoise and lapis from Persian tiles, pomegranate for the accent. Change them here. */
-@font-face{font-family:Gabarito;src:url(assets/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:Figtree;src:url(assets/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Gabarito;src:url(gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{
   color-scheme:light dark;
   --sky:light-dark(#4cc9bd,#0c5c5e);      /* turquoise */
@@ -90,7 +90,7 @@ cite{font-style:italic}
 .cols h3{margin-bottom:10px}
 .cols li{padding:6px 0}
 
-/* Profile picture: replace assets/portrait.jpg to change it */
+/* Profile picture: replace portrait.jpg to change it */
 #photo{padding-block:clamp(36px,5vw,60px)}
 #photo h2{font-size:28px;margin-bottom:18px}
 .portrait{display:block;width:170px;height:170px;object-fit:cover;object-position:50% 22%;border-radius:50%}
